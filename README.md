@@ -1,6 +1,6 @@
 - 👋 Hi, I'm **Sai Sarvesh**, a second-year Mechanical Engineering student at VIT Chennai
 - 👀 I'm interested in cricket, football, F1, quizzing and listening to music
-- 🌱 I'm currently learning sports analytics with Python. I've built a football xG model and an IPL expected runs and wickets model
+- 🌱 I'm currently learning sports analytics with Python. I've built a football xG model and an [IPL expected runs and wickets model](https://github.com/HoneyBadger0718/ipl-expected-runs-wickets)
 - 💞️ I'm looking to collaborate on cricket and football analytics projects
 - 📫 How to reach me: 📞 +91 99624 48263 · ✉️ sathiyaam.c@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/sai-sarvesh-33a444385)
 - 😄 Pronouns: he/him
