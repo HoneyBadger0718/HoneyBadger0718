@@ -1,12 +1,7 @@
-- 👋 Hi, I’m @HoneyBadger0718
-- 👀 I’m interested in Cricket,Football,Looksmaxxing,Music,Quiz and F1...
-- 🌱 I’m currently learning To develop an app here...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: They Dont Know Me Son...
-- ⚡ Fun fact: ...
-
-<!---
-HoneyBadger0718/HoneyBadger0718 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👋 Hi, I'm **Sai Sarvesh**, a second-year Mechanical Engineering student at VIT Chennai
+- 👀 I'm interested in cricket, football, F1, quizzing and listening to music
+- 🌱 I'm currently learning sports analytics with Python. I've built a football xG model and an IPL expected runs and wickets model
+- 💞️ I'm looking to collaborate on cricket and football analytics projects
+- 📫 How to reach me: 📞 +91 99624 48263 · ✉️ sathiyaam.c@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/sai-sarvesh-33a444385)
+- 😄 Pronouns: he/him
+- ⚡ Fun fact: I'm a football goalkeeper with a 3rd Dan black belt in Taekwondo, so I'm just as happy kicking the ball away as stopping it
